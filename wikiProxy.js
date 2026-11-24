@@ -291,6 +291,9 @@ module.exports = {
             };
 
             if( req.method == "POST" || req.method == "PUT" ) {
+                res.status = 401;
+                return res.send("401 Access denied\nWriteable access denied");
+
                 var body = "";
                 req.on("data", function(chunk) {
                     body += chunk;
