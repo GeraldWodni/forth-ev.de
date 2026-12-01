@@ -110,8 +110,8 @@ module.exports = {
         });
 
         /** wiki proxy **/
-	//k.router.get("/wiki", (req, res ) => res.send( "Offline due to PHP" ) );
-        k.useSiteModule( "/wiki", k.website, "wikiProxy.js", { setup: { vals: vals, renderVals: renderVals } } );
+	k.router.get("/wiki*", (req, res ) => res.send( "Offline due to PHP" ) );
+        //k.useSiteModule( "/wiki", k.website, "wikiProxy.js", { setup: { vals: vals, renderVals: renderVals } } );
 
         /** profile **/
         k.router.use( k.users.loginRequired( "login", { path: "/profile" } ) );
