@@ -583,7 +583,7 @@ INSERT INTO `navigation` VALUES (6,'µC-Verleih','µVerleih',900.00,0,'/wiki/mcv
 INSERT INTO `navigation` VALUES (7,'Events','Events',25.00,1,'/events','wechat','category','top',5,'tagungen.jade');
 INSERT INTO `navigation` VALUES (8,'Forth-Magazin','Magazin',40.00,1,'/wiki/vd-archiv','newspaper-o','forth','top',0,'4d-archiv.jade');
 INSERT INTO `navigation` VALUES (10,'Alben','Alben',50.00,1,'/albums','picture-o','albums','top',0,'albums.jade');
-INSERT INTO `navigation` VALUES (11,'Datenschutzerklärung','Datenschutzerklärung',115.00,1,'/wiki/datenschutzerklaerung','list-ul','category','bottom',0,'');
+INSERT INTO `navigation` VALUES (11,'Datenschutzerklärung','Datenschutzerklärung',115.00,1,'datenschutzerklaerung','list-ul','category','bottom',0,'datenschutzerklaerung.md');
 INSERT INTO `navigation` VALUES (12,'Hilfe','Hilfe',900.00,1,'/help','question-circle','help','bottom',0,'help.md');
 /*!40000 ALTER TABLE `navigation` ENABLE KEYS */;
 UNLOCK TABLES;
