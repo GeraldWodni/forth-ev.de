@@ -212,5 +212,5 @@ Als verantwortungsbewusster Verein verzichten wir auf eine automatische Entschei
 
 ---
 
-Diese Datenschutzerklärung wurde durch den [[https://dsgvo-muster-datenschutzerklaerung.dg-datenschutz.de/|Datenschutzerklärungs-Generator der DGD Deutsche Gesellschaft für Datenschutz GmbH]], die als [[https://dg-datenschutz.de/datenschutz-dienstleistungen/externer-datenschutzbeauftragter/|Externer Datenschutzbeauftragter Oberbayern]] tätig ist, in Kooperation mit den [[https://www.wbs-law.de/it-recht/datenschutzrecht|Datenschutz Anwälten der Kanzlei WILDE BEUGER SOLMECKE | Rechtsanwälte]] erstellt.
+Diese Datenschutzerklärung wurde durch den [Datenschutzerklärungs-Generator der DGD Deutsche Gesellschaft für Datenschutz GmbH](https://dsgvo-muster-datenschutzerklaerung.dg-datenschutz.de/), die als [Externer Datenschutzbeauftragter Oberbayern](https://dg-datenschutz.de/datenschutz-dienstleistungen/externer-datenschutzbeauftragter/) tätig ist, in Kooperation mit den [Datenschutz Anwälten der Kanzlei WILDE BEUGER SOLMECKE | Rechtsanwälte](https://www.wbs-law.de/it-recht/datenschutzrecht) erstellt.
 
