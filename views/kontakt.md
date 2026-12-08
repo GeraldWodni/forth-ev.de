@@ -31,5 +31,3 @@
 [THEN]
 ````
 
- [weitere Kontaktoptionen](https://forth-ev.de/wiki/infos)
-
