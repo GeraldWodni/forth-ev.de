@@ -110,8 +110,28 @@ module.exports = {
         });
 
         /** wiki proxy **/
-	k.router.get("/wiki*", (req, res ) => res.send( "Offline due to PHP" ) );
-        //k.useSiteModule( "/wiki", k.website, "wikiProxy.js", { setup: { vals: vals, renderVals: renderVals } } );
+	k.router.postman("/wiki*", (req, res ) => {
+            /* add cookie and redirect on correct values */
+            const accept = req.postman.id("accept");
+            const human  = req.postman.id("human");
+            const system = req.postman.uint("system");
+            if( accept == "yes" && human == "yes" && system == "4" ) {
+                res.cookie( "forthEvWiki", "okay", {
+                    maxAge: 60 * 60 * 1000,
+                });
+                k.jade.render( req, res, "wikiAllowed", vals( req, {} ));
+            } else {
+                k.jade.render( req, res, "wikiDenied", vals( req, {} ));
+            }
+        });
+	k.router.get("/wiki*", (req, res, next ) => {
+            /* ship website, only allow on cookie */
+            if( req.cookies.forthEvWiki == "okay" )
+                return next();
+
+            k.jade.render( req, res, "wikiLock", vals( req, {} ));
+        });
+        k.useSiteModule( "/wiki", k.website, "wikiProxy.js", { setup: { vals: vals, renderVals: renderVals } } );
 
         /** profile **/
         k.router.use( k.users.loginRequired( "login", { path: "/profile" } ) );
